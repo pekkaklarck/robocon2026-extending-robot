@@ -5,7 +5,7 @@ from robot.api.parsing import get_model, ModelVisitor, Tags, Token, KeywordCall
 
 path = sys.argv[1]
 model = get_model(path)
-#astpretty.pprint(model)
+# astpretty.pprint(model)
 
 
 class Fixer(ModelVisitor):

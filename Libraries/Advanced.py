@@ -8,6 +8,7 @@ from robot.api.exceptions import SkipExecution, ContinuableFailure
 
 class TurnDirection(Enum):
     """Turn directions."""
+
     LEFT = auto()
     RIGHT = auto()
 
