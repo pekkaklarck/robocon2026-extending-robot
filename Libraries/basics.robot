@@ -10,6 +10,9 @@ Arguments
     Default values    Robot
     Default values    Robot    Hi
     Default values    Robot    greeting=Hi
+    Varargs
+    Varargs    a
+    Varargs    a    b    c    d
     Argument conversion    2026-02-10 09:00    7 hours
 
 Status

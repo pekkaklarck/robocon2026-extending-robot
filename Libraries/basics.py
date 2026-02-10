@@ -15,6 +15,10 @@ def default_values(name, greeting='Hello'):
     print(f'{greeting}, {name}!')
 
 
+def varargs(*args):
+    print(args)
+
+
 def argument_conversion(start: datetime, duration: timedelta):
     print(start.year)
     print(duration.total_seconds())
@@ -30,6 +34,7 @@ def log_using_print():
     print('Second line of the first message.')
     print('*INFO* Hi with explicit INFO level!')
     print('*DEBUG* Hello, DEBUG!')
+    print('*HTML* This is <b>bold</b>!')
 
 
 def log_using_api():
