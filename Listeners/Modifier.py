@@ -1,5 +1,5 @@
-from robot.api.interfaces import ListenerV3
 from robot import running, result
+from robot.api.interfaces import ListenerV3
 
 
 class Modifier(ListenerV3):
