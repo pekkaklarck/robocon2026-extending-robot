@@ -1,3 +1,9 @@
+"""Pre-run modifier to select only every Xth test for execution.
+
+Usage:
+    robot --prerunmodifier RunEveryXth.py[:x][:start] path/to/tests.robot
+"""
+
 from robot.api import SuiteVisitor, TestSuite
 
 
