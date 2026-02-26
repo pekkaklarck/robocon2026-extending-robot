@@ -5,16 +5,25 @@ In this directory we have examples related to creating libraries.
 ## Basic features
 
 [basics.py](basics.py) and [basics.robot](basics.robot) cover the basics of
-the library API. That includes creating a library as a module, creating keyword
-as a function, logging, basics of argument conversion and reporting status.
-Participants should be familiar with these topics beforehand, but we go through
-them quickly before continuing with more advanced topics.
+the library API. That includes:
+
+- Creating a library as a module with functions
+- Using arguments
+- Basics of argument conversion
+- Logging
+- Reporting status
+- Returning values
+
+Most of these examples were created already before the workshop and participants
+were expected to be familiar with the covered topics. The examples were gone
+through together before continuing with more advanced topics, though.
 
 ## Advanced topics
 
 [advanced.robot](advanced.robot) and [Advanced.py](Advanced.py) were created
 during the workshop day. They contain examples related to the following topics:
 
+- Creating library as a class with methods
 - Library state and passing arguments to libraries
 - Advanced argument conversion (restricting values with `Enum` and `Literal`,
   custom converters, ...)
@@ -25,7 +34,7 @@ during the workshop day. They contain examples related to the following topics:
 
 ## Dynamic library API
 
-[dynamic.robot](dynamic.robot) and [Dynamic.py](Dynamic.py) quickly introduces
+[dynamic.robot](dynamic.robot) and [Dynamic.py](Dynamic.py) quickly introduce
 the dynamic library API. This API is used, for example, by the
 [Remote library API](https://github.com/robotframework/RemoteInterface) and
 [PythonLibCore](https://github.com/robotframework/PythonLibCore) that in turn

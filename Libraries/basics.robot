@@ -23,3 +23,7 @@ Status
 Logging
     Log using print
     Log using API
+
+Returning values
+    ${value} =    Return something
+    Should be equal    ${value}    something

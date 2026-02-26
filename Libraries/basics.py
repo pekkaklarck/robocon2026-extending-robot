@@ -40,3 +40,7 @@ def log_using_print():
 def log_using_api():
     logger.info("Hello using INFO")
     logger.debug("Hi using <b>DEBUG</b>", html=True)
+
+
+def return_something():
+    return "something"
