@@ -1,11 +1,27 @@
+import ast
 import sys
-import astpretty
+try:
+    import astpretty    # Third-party module to provide better debugging.
+except ImportError:
+    astpretty = None
+
 from robot.api import TestSuite
 from robot.api.parsing import get_model, ModelVisitor, Tags, Token, KeywordCall
 
-path = sys.argv[1]
+
+try:
+    path = sys.argv[1]
+except IndexError:
+    sys.exit("Usage: python model.py path")
 model = get_model(path)
-# astpretty.pprint(model)
+
+
+print(f"1. Model created from file '{path}':\n")
+if astpretty:
+    astpretty.pprint(model)
+else:
+    print(ast.dump(model, include_attributes=True))
+print()
 
 
 class Fixer(ModelVisitor):
@@ -21,8 +37,11 @@ class Fixer(ModelVisitor):
             kw.value = "Log to console"
 
 
+print("2. Modify model and save data back to disk.\n")
 Fixer().visit(model)
 model.save()
 
+
+print('3. Execute the modified model:\n')
 suite = TestSuite.from_model(model)
 suite.run()
